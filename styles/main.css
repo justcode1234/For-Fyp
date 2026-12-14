@@ -1,0 +1,92 @@
+/* Monochrome page and form controls */
+body {
+    margin: 24px auto;
+    padding: 0 16px;
+    max-width: 800px;
+    font: 16px/1.5 "Segoe UI", Arial, sans-serif;
+    background: white;
+    color: black;
+    accent-color: black;
+}
+
+h1 { font-size: 28px; margin-bottom: 4px; }
+h2 { font-size: 20px; margin: 0 0 12px; }
+h3 { font-size: 16px; }
+p { margin: 8px 0; }
+a { color: inherit; }
+.muted, #modelStatus, details, .examples button { font-size: 14px; }
+.muted { color: #444; }
+[hidden] { display: none !important; }
+::selection { color: white; background: black; }
+
+section {
+    margin: 18px 0;
+    padding: clamp(14px, 3vw, 24px);
+    border: 1px solid #bbb;
+    border-radius: 10px;
+}
+
+.controls, form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.controls { flex-wrap: wrap; margin: 10px 0; }
+button, input, select {
+    font: inherit;
+    color: black;
+    background: white;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    padding: 8px 10px;
+    box-sizing: border-box;
+    max-width: 100%;
+}
+
+button, summary { cursor: pointer; }
+#init, #send, #load {
+    background: black;
+    color: white;
+    border-color: black;
+    padding-inline: 16px;
+    font-weight: 600;
+}
+
+button:enabled:hover { outline: 1px solid black; }
+button:disabled { opacity: 0.5; cursor: default; }
+:focus-visible { outline: 2px solid black; outline-offset: 2px; }
+progress, #chart { width: 100%; }
+
+/* Chat and stock chart */
+#chat {
+    height: clamp(160px, 28vh, 320px);
+    margin: 12px 0;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+#chat, #fileList { overflow-y: auto; overflow-wrap: anywhere; }
+.msg { white-space: pre-wrap; padding: 8px; }
+.msg small { display: block; font-weight: 600; margin-bottom: 4px; }
+.user { background: #eee; border-radius: 6px; }
+#question { flex: 1; min-width: 0; }
+#chart { display: block; }
+#metrics { gap: 18px; }
+.metric b { display: block; }
+
+/* Financial documents and retrieved passages */
+details { margin: 12px 0; }
+#fileList { max-height: 180px; padding-left: 25px; }
+#evidence article {
+    padding: 8px 0;
+    border-top: 1px solid #ddd;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 520px) {
+    #model, .examples button { width: 100%; }
+    .examples button { text-align: left; }
+    #metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

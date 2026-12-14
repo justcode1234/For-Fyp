@@ -1,0 +1,3 @@
+Scenario simulation
+
+Monte Carlo simulation samples possible outcomes under assumed distributions. Results depend on assumptions and are not guaranteed forecasts.

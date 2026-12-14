@@ -1,0 +1,3 @@
+Uncertainty
+
+Forecasts are uncertain. A decision-support system should state assumptions and decline unsupported predictions.

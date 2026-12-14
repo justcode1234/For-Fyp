@@ -1,0 +1,3 @@
+Historical testing
+
+A backtest evaluates a rule on historical data. Test chronologically and account for costs; past results do not establish future performance.

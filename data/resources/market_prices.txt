@@ -1,0 +1,3 @@
+Market prices
+
+Current stock quotes require a current data source. The bundled prototype data are synthetic and cannot establish real market prices.

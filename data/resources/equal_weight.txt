@@ -1,0 +1,3 @@
+Equal weight
+
+Equal weighting assigns the same allocation to each asset. It is a useful baseline because estimated parameters can be noisy.

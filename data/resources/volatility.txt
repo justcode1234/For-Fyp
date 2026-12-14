@@ -1,0 +1,3 @@
+Volatility
+
+Volatility measures the variability of returns. Higher volatility indicates larger fluctuations, not a guaranteed loss.

@@ -1,0 +1,3 @@
+Portfolio optimisation
+
+Mean-variance portfolio selection balances estimated expected returns against variance, subject to portfolio constraints. Estimates are uncertain.

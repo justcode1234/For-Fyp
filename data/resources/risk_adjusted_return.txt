@@ -1,0 +1,3 @@
+Risk-adjusted return
+
+The Sharpe ratio compares excess return with return variability. Historical ratios need not persist.

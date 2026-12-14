@@ -1,0 +1,3 @@
+Paper trading
+
+Paper trading simulates order execution without real money. Simulated fills can differ from live execution.

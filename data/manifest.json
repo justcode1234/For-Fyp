@@ -1,0 +1,121 @@
+[
+  {
+    "file": "diversification.txt",
+    "title": "Diversification",
+    "keywords": "diversification diversify concentration sectors holdings risk",
+    "source": "https://www.investor.gov/introduction-investing/investing-basics/glossary/diversification",
+    "kind": "Project-authored reference note"
+  },
+  {
+    "file": "volatility.txt",
+    "title": "Volatility",
+    "keywords": "volatility volatile risk fluctuation standard deviation",
+    "source": "https://www.investor.gov/introduction-investing/investing-basics/glossary/volatility",
+    "kind": "Project-authored reference note"
+  },
+  {
+    "file": "portfolio_optimisation.txt",
+    "title": "Portfolio optimisation",
+    "keywords": "allocation optimise optimize rebalance weights markowitz portfolio",
+    "source": "https://doi.org/10.1111/j.1540-6261.1952.tb01525.x",
+    "kind": "Project-authored reference note"
+  },
+  {
+    "file": "equal_weight.txt",
+    "title": "Equal weight",
+    "keywords": "equal weight baseline benchmark naive compare",
+    "source": "https://doi.org/10.1093/rfs/hhm075",
+    "kind": "Project-authored reference note"
+  },
+  {
+    "file": "scenario_simulation.txt",
+    "title": "Scenario simulation",
+    "keywords": "monte carlo simulation scenarios downside uncertainty",
+    "source": "https://jbhender.github.io/Stats506/F18/GP/Group21.html",
+    "kind": "Project-authored reference note"
+  },
+  {
+    "file": "risk_adjusted_return.txt",
+    "title": "Risk-adjusted return",
+    "keywords": "sharpe ratio risk adjusted performance",
+    "source": "https://web.stanford.edu/~wfsharpe/art/sr/sr.htm",
+    "kind": "Project-authored reference note"
+  },
+  {
+    "file": "drawdown.txt",
+    "title": "Drawdown",
+    "keywords": "drawdown peak loss decline downside",
+    "source": "https://www.investopedia.com/terms/m/maximum-drawdown-mdd.asp",
+    "kind": "Project-authored reference note"
+  },
+  {
+    "file": "paper_trading.txt",
+    "title": "Paper trading",
+    "keywords": "paper trade simulated order execution approval buy sell",
+    "source": "https://docs.alpaca.markets/docs/paper-trading",
+    "kind": "Project-authored reference note"
+  },
+  {
+    "file": "historical_testing.txt",
+    "title": "Historical testing",
+    "keywords": "backtest historical testing transaction costs past future",
+    "source": "https://github.com/kernc/backtesting.py",
+    "kind": "Project-authored reference note"
+  },
+  {
+    "file": "financial_reports.txt",
+    "title": "Financial reports",
+    "keywords": "sec filings annual quarterly reports 10k 10q financial statements",
+    "source": "https://www.sec.gov/edgar/search/",
+    "kind": "Project-authored reference note"
+  },
+  {
+    "file": "market_prices.txt",
+    "title": "Market prices",
+    "keywords": "stock price current quote latest live market data",
+    "source": "https://github.com/ranaroussi/yfinance",
+    "kind": "Project-authored reference note"
+  },
+  {
+    "file": "uncertainty.txt",
+    "title": "Uncertainty",
+    "keywords": "guaranteed profit certainty forecast prediction unknown",
+    "source": "https://www.investor.gov/introduction-investing/investing-basics/what-investing",
+    "kind": "Project-authored reference note"
+  },
+  {
+    "file": "apple_2025_10k.txt",
+    "title": "Apple AAPL FY2025 filing",
+    "keywords": "apple aapl revenue net sales income services iphone fiscal 2025 annual report 10k",
+    "source": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+    "kind": "Dated SEC filing fact note (not full filing)"
+  },
+  {
+    "file": "nvidia_2025_10k.txt",
+    "title": "NVIDIA NVDA FY2025 filing",
+    "keywords": "nvidia nvda revenue sales income gross margin fiscal 2025 annual report 10k",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+    "kind": "Dated SEC filing fact note (not full filing)"
+  },
+  {
+    "file": "alphabet_2025_10k.txt",
+    "title": "Alphabet GOOGL FY2025 filing",
+    "keywords": "alphabet google googl revenue cloud services fiscal 2025 annual report 10k",
+    "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+    "kind": "Dated SEC filing fact note (not full filing)"
+  },
+  {
+    "file": "tesla_2025_10k.txt",
+    "title": "Tesla TSLA FY2025 filing",
+    "keywords": "tesla tsla automotive revenue sales fiscal 2025 annual report 10k",
+    "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+    "kind": "Dated SEC filing fact note (not full filing)"
+  },
+  {
+    "file": "amd_2025_10k.txt",
+    "title": "AMD FY2025 filing",
+    "keywords": "amd advanced micro devices revenue data center fiscal 2025 annual report 10k",
+    "source": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000021/amd-20251227.htm",
+    "kind": "Dated SEC filing fact note (not full filing)"
+  }
+]

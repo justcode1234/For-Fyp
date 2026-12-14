@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Financial Advisor Bot</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <h1>Financial Advisor Bot</h1>
+    <p class="muted">CM3070 — Topic 4.2 proof of concept</p>
+    <p>For education only. Check generated answers against the evidence.</p>
+
+    <!-- Loading is explicit because the first download is close to a gigabyte. -->
+    <section>
+        <h2>Chat</h2>
+        <div class="controls">
+            <label for="model">Model</label>
+            <select id="model">
+                <option value="finance" selected>Finance Qwen 1.5B · Fine-tuned</option>
+                <option value="qwen15">Qwen2.5 1.5B · Original</option>
+                <option value="qwen">Qwen2.5 0.5B · Original</option>
+                <option value="evidence">Evidence only</option>
+            </select>
+            <button id="init">Load model</button>
+            <label><input type="checkbox" id="rag" checked> Use RAG</label>
+        </div>
+        <p id="modelStatus" role="status"></p>
+        <progress id="modelProgress" aria-label="Model download" max="100" value="0" hidden></progress>
+        <div id="chat" role="log" aria-live="polite">
+            <div class="msg bot">Ask a finance question or choose an example below.</div>
+        </div>
+        <form id="form">
+            <input id="question" aria-label="Your question" placeholder="Type your question…" maxlength="600" required>
+            <button id="send">Send</button>
+        </form>
+        <!-- Examples use the same routing and generation as typed questions. -->
+        <div class="controls examples">
+            <button>Explain diversification</button>
+            <button>What was NVIDIA revenue in FY2025?</button>
+            <button>Analyse NVDA</button>
+            <button>What is NVDA’s historical return?</button>
+        </div>
+    </section>
+
+    <!-- Stock chart and deterministic financial analysis. -->
+    <section>
+        <h2>Stock chart</h2>
+        <div class="controls">
+            <label>Stock
+                <select id="symbol"></select>
+            </label>
+            <label><input id="sample" type="checkbox"> Use synthetic prices</label>
+            <button id="load">Load chart</button>
+            <button id="download" disabled>Download CSV</button>
+        </div>
+        <label class="muted"><input id="autoRefresh" type="checkbox"> Refresh daily prices every hour</label>
+        <p id="marketStatus" role="status">Choose a stock and load the chart.</p>
+        <!-- The viewBox matches the drawing coordinates in chart.js and scales with the page. -->
+        <svg id="chart" hidden viewBox="0 0 520 250" role="img" aria-label="Stock closing price chart"></svg>
+        <div id="metrics" class="controls"></div>
+        <p id="dates" class="muted">Daily closing prices only.</p>
+    </section>
+
+    <!-- Visible document ingestion and query-level retrieval evidence. -->
+    <section>
+        <h2>RAG — Financial resources</h2>
+        <p class="muted">Bundled finance notes and dated filing facts. Import your own files to extend the local index.</p>
+        <label for="files">Add local files (.txt, .md, .csv, .json, .html, .pdf)</label>
+        <input id="files" type="file" multiple accept=".txt,.md,.csv,.json,.html,.htm,.pdf">
+        <p class="muted">Imported documents stay in this tab. Only import files you may use.</p>
+        <progress id="ragProgress" max="1" value="0"></progress>
+        <p id="ragStatus" role="status">Loading document manifest…</p>
+        <details>
+            <summary>Indexed files</summary>
+            <ul id="fileList"></ul>
+        </details>
+        <h3>Retrieved files for the last question</h3>
+        <p id="queryStatus" class="muted" role="status">Waiting for a question.</p>
+        <div id="evidence">No passages retrieved yet.</div>
+    </section>
+
+    <script type="module" src="scripts/app.js"></script>
+</body>
+</html>

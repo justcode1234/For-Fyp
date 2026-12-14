@@ -1,0 +1,3 @@
+Drawdown
+
+Maximum drawdown measures the largest peak-to-trough decline in a portfolio value series.
